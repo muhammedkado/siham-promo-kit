@@ -10,7 +10,7 @@
 
 1. نزّل الملفات (كل ملف لحاله من تحت، أو الكل ZIP).
 2. افتح الأداة يلي بتستعملها (Gemini / Nano Banana أو أي تطبيق تاني)، اختار فيديو عمودي 9:16.
-3. أسهل طريق: برومبت A مع فيديو الأسد + الصور 02 و 03 + الأيقونة. إذا بدك الـgameplay يضل حقيقي 100%: برومبت B.
+3. أسهل طريق: برومبت A مع فيديو الأسد + الصورتين 02 و 03. إذا بدك الـgameplay يضل حقيقي 100%: برومبت B.
 4. إذا الأداة بتعمل صور بس (نانو بنانا للصور): C ثم D، وبعدين حرّكهم ببرومبت E بأداة الفيديو.
 5. بالمونتاج (CapCut مثلاً): حط كرت النهاية الجاهز آخر ثانيتين، وضيف النصوص من جدول «نصوص الشاشة» وموسيقى.
 
@@ -51,19 +51,19 @@
 
 ### A. برومبت الفيديو الكامل (الأسهل: برومبت واحد)
 
-**فيديو** · بترفع معه: `video/gameplay-lion-10s.mp4` + `images/02-gameplay-mid.png` + `images/03-picture-revealed.png` + `brand/app-icon-512.png`
+**فيديو** · بترفع معه: `video/gameplay-lion-10s.mp4` + `images/02-gameplay-mid.png` + `images/03-picture-revealed.png`
 
-ارفع الفيديو + الصور التلاتة، والصق البرومبت. إذا الأداة ما بتقبل فيديو، ارفع الصور بس واحذف السطر تبع "attached gameplay video".
+ارفع الفيديو + الصورتين، والصق البرومبت. إذا الأداة ما بتقبل فيديو، ارفع الصورتين بس وبدّل جملة "plays the attached gameplay video exactly as it is" بـ "shows the same puzzle being solved". الشعار واسم اللعبة ما بينطلبوا من الموديل: بتحطهم إنت من كرت النهاية.
 
 ```text
-Create a 10-second vertical (9:16) ad for a mobile puzzle game called "Siham". Mood: bright, playful, satisfying. Upbeat casual-game music, with a soft "pop" and "whoosh" each time an arrow flies away.
+Create a 10-second vertical (9:16) ad for a mobile puzzle game. Mood: bright, playful, satisfying. Upbeat casual-game music, with a soft "pop" and "whoosh" each time an arrow flies away.
 
 What the game is: a board is covered with tangled, candy-colored arrows. Tapping an arrow makes it fly off the board in the direction it points. Every arrow that leaves uncovers part of a hidden pixel-art picture, until the whole picture is revealed.
 
 Shot 1 (0-2s) - hook: close-up of a smartphone held in one hand. The screen shows the puzzle exactly as in the attached screenshot of the half-solved lion board. A thumb taps one arrow and it shoots off the board, leaving a short light trail.
 Shot 2 (2-6s) - gameplay: slow push-in on the phone. The screen plays the attached gameplay video exactly as it is: arrows fly out one after another, faster and faster, and the lion picture appears underneath. A few glossy 3D arrows in the same candy colors burst out of the screen past the camera.
 Shot 3 (6-8.5s) - payoff: the last arrow leaves and the full picture is revealed, exactly like the attached screenshot of the finished lion. Small confetti burst around the phone.
-Shot 4 (8.5-10s) - ending: the phone drifts back into a deep-blue night sky with soft glowing arrows and pastel clouds; the app icon from the attached icon image appears in the center, clean and unchanged.
+Shot 4 (8.5-10s) - ending: the phone drifts away and the frame becomes a calm deep-blue night sky with a few soft glowing arrows near the edges and pastel clouds at the bottom. Keep the center of the frame empty and clean (I will place my own logo card there in editing).
 
 Rules:
 - The game screen must look exactly like the attached references: same UI, same colors, same arrows, same pictures. Do not invent other gameplay, characters, menus or UI.
