@@ -53,7 +53,7 @@
 
 **فيديو** · بترفع معه: `video/gameplay-lion-10s.mp4` + `images/02-gameplay-mid.png` + `images/03-picture-revealed.png`
 
-ارفع الفيديو + الصورتين، والصق البرومبت. إذا الأداة ما بتقبل فيديو، ارفع الصورتين بس وبدّل جملة "plays the attached gameplay video exactly as it is" بـ "shows the same puzzle being solved". الشعار واسم اللعبة ما بينطلبوا من الموديل: بتحطهم إنت من كرت النهاية.
+ارفع الفيديو + الصورتين، والصق البرومبت. إذا الأداة ما بتقبل فيديو، ارفع الصورتين بس وبدّل جملة `plays the attached gameplay video exactly as it is` بهالجملة: `shows the same puzzle being solved`. الشعار واسم اللعبة ما بينطلبوا من الموديل: بتحطهم إنت من كرت النهاية.
 
 ```text
 Create a 10-second vertical (9:16) ad for a mobile puzzle game. Mood: bright, playful, satisfying. Upbeat casual-game music, with a soft "pop" and "whoosh" each time an arrow flies away.
